@@ -1,0 +1,194 @@
+body {
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04';
+    -webkit-font-smoothing: antialiased;
+    background: linear-gradient(135deg, #061333 0%, #597397 100%);
+    margin: 10px;
+    color: white;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+    font-weight: 600;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.6s ease;
+}
+
+nav a:hover {
+    transform: translateY(-3.5px);
+}
+
+header img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+.section_presentation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+@keyframes imagelogo2 {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 2;
+        transform: translateY(0);
+    }
+
+}
+
+.section_presentation img {
+    opacity: 0;
+    animation: imagelogo2 0.5s ease-out forwards;
+    animation-delay: 0.8s;
+}
+
+.cv_photo {
+    display: flex;
+    flex-direction: column;
+}
+
+.cv_photo #cv {
+    text-decoration: none;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04';
+    -webkit-font-smoothing: antialiased;
+    opacity: 0;
+    animation: link_cv 0.5s ease-out forwards;
+    animation-delay: 0.8s;
+    padding: 10px;
+    margin-right: 360px;
+    border-radius: 10px;
+    box-shadow: 10px 15px 50px rgba(0, 255, 34, 0.575);
+    border-right: 5px solid rgb(0, 255, 34);
+
+}
+
+@keyframes link_cv {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes Title_presentation {
+    0%{
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.Title_presentation {
+    letter-spacing: 1.5px;
+    font-size: 4rem;
+    animation: Title_presentation 1s ease forwards;
+}
+
+.hi_edit {
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-style: italic;
+    font-stretch: expanded;
+    text-transform: uppercase;
+    font-size: 5rem;
+    letter-spacing: -2px;
+}
+.links{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+[target="_blank"]{
+    text-decoration: none;
+    color: white;
+    font-size: 1.6rem;
+
+}
+[target="_blank"]:hover{
+    color: #334258;
+}
+.projects{
+    letter-spacing: 1.5px;
+    font-style: italic;
+    font-size: 3rem;
+    text-align: center;
+}
+.newofppt{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    transition: 0.8s ease;
+}
+.newofppt img{
+    width: 50%;
+    border-radius: 10px;
+
+}
+.newofppt p{
+    line-height: 30px;
+}
+.newofppt h2{
+    text-align: center;
+    font-size: 3rem;
+}
+
+.newofppt:hover{
+    color: black;
+    background-color: rgb(245, 245, 245);
+    padding: 25px;
+    border-radius: 25px;
+    transform: scale(0.9);
+    font-size: 1.5rem;
+}
+.newofppt a{
+    text-decoration: none;
+    color: black;
+
+}
+@keyframes succes_balise {
+     0% {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.succes_balise{
+    color: rgba(0, 255, 34, 0.795);
+    text-shadow: 5px 15px 50px rgb(0, 255, 34);
+    animation: succes_balise 4s  ease forwards;
+}
